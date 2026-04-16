@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>십우도와 템플스테이의 공간적 여정</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;700&family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Scroll Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div class="presentation-container">
+        <!-- Left: Sticky Visual Pane -->
+        <div class="visual-pane" id="visualPane">
+            <div class="visual-canvas">
+                <!-- Data Visualization Elements -->
+                <div class="abstract-element city-cluster" id="cityCluster">
+                    <div class="city-node n1"></div>
+                    <div class="city-node n2"></div>
+                    <div class="city-node n3"></div>
+                    <div class="city-node n4"></div>
+                    <div class="city-node n5"></div>
+                </div>
+                
+                <div class="abstract-element temple-space" id="templeSpace">
+                    <div class="temple-ring"></div>
+                </div>
+                
+                <div class="abstract-element ox-shape" id="oxShape"></div>
+                <div class="abstract-element self-dot" id="selfDot"></div>
+                
+                <div class="visual-title-box" style="word-break: keep-all; padding: 0 20px;">
+                    <h1 class="vt-title" id="vtTitle">십우도(十牛圖)와 템플스테이</h1>
+                    <div class="vt-author" style="margin-top: 2rem; font-size: 1.05rem; color: var(--text-primary); letter-spacing: 1px; display: flex; flex-direction: column; align-items: center;">
+                        <img src="assets/khu.png" alt="경희대학교" style="height: 55px; margin-bottom: 0.8rem; filter: grayscale(100%) opacity(0.7); mix-blend-mode: multiply;">
+                        <span>경희대학교 이과대학 지리학과 2026103825 고대현</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Scrolling Content Pane -->
+        <div class="content-pane" id="contentPane">
+            
+            <!-- Section 1 -->
+            <section class="script-section" data-step="intro">
+                <div class="section-badge">도입 / INTRODUCTION</div>
+                <h2 class="section-title">치유의 지리학으로 본<br>자아 통합의 여정</h2>
+                
+                <div class="script-card">
+                    <ul class="bullet-list">
+                        <li><strong>수업의 핵심 배경:</strong> 불교의 마음 성찰과 정신분석학적 치료를 바탕으로 한 무의식 치유</li>
+                        <li><strong>발표의 목적:</strong> 단순한 사찰 체험을 넘어, '템플스테이'라는 필수 과제를 지리학적 관점에서 새롭게 해석</li>
+                        <li><strong>분석의 핵심 관점:</strong> 특정한 장소가 심리에 미치는 영향을 묻는 '치유의 지리학'과 선불교 '십우도(十牛圖)'의 이론적 융합</li>
+                    </ul>
+                    <p class="highlight-text">"물리적 공간의 이동은 어떻게 자아 통합으로 이어지는가?"</p>
+                    <div class="note-box">
+                        <span class="note-icon">💡</span>
+                        <span><strong>치유의 지리학(Geography of Healing):</strong> 특정 장소가 인간의 심리적 안정과 치유에 미치는 영향을 연구하는 지리학 분야.</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2 -->
+            <section class="script-section" data-step="simu">
+                <div class="section-badge">전개 1 / STAGE 1</div>
+                <h2 class="section-title">심우(尋牛):<br>공간의 이동과 마음의 탐색</h2>
+                
+                <div class="script-card">
+                    <ul class="bullet-list">
+                        <li><strong>십우도(十牛圖)의 소:</strong> 마음 공부의 과정을 상징하며, '소'는 우리가 잃어버린 참자아와 궁극적 진리를 의미</li>
+                        <li><strong>심우(尋牛)의 단계:</strong> 번뇌와 망상으로 방황하던 마음이 길을 나서며 치유를 탐색하는 첫 과정</li>
+                        <li><strong>지리학적 치유 공간:</strong> 억압이 가득한 '도심(세속 공간)'을 떠나, 자연과 고립된 사찰이라는 '치유의 물리적 공간'으로 이동하는 단절의 결단</li>
+                    </ul>
+                    <p class="highlight-text">"스트레스가 가득한 '세속 공간'을 떠나,<br>단절감이 있는 '치유의 공간(산사)'으로 이동하다."</p>
+                </div>
+            </section>
+
+            <!-- Section 3 -->
+            <section class="script-section" data-step="mokgu">
+                <div class="section-badge">전개 2 / STAGE 2</div>
+                <h2 class="section-title">득우(得牛)에서 기우귀가(騎牛歸家)까지:<br>치유의 장소와 자아 통합</h2>
+                
+                <div class="script-card">
+                    <ul class="bullet-list">
+                        <li><strong>득우(得牛)와 목우(牧牛):</strong> 도망치려는 소(번뇌)를 붙잡고 달래며 길들이는 본격적인 심리 치유의 과정</li>
+                        <li><strong>장소가 주는 치유의 힘:</strong> 일상과 완전히 격리된 템플스테이만의 고요한 공간이 명상(위빠사나)에 온전히 집중하도록 유도</li>
+                        <li><strong>무의식의 객관화:</strong> 감정과 혼란을 멀리서 관찰하고 대면하여, 상처받은 무의식을 안전하게 치료함</li>
+                        <li><strong>기우귀가(騎牛歸家):</strong> 마침내 소를 타고 돌아오는 단계로, 정신분석학적으로 완전한 <strong>'자아 통합'</strong>이 이루어지는 순간</li>
+                    </ul>
+                    <p class="highlight-text">"물리적 단절이 내면의 온전한 연결을 만들어내다."</p>
+                </div>
+            </section>
+
+            <!-- Section 4 -->
+            <section class="script-section" data-step="return">
+                <div class="section-badge">결론 / CONCLUSION</div>
+                <h2 class="section-title">입전수수(入廛垂手):<br>공간적 회귀와 실천적 삶</h2>
+                
+                <div class="script-card">
+                    <ul class="bullet-list">
+                        <li><strong>치유의 궁극적 목적:</strong> 템플스테이의 목표는 단순히 산사에서 평온함을 빌리며 세상을 도피하는 것에 그치지 않음</li>
+                        <li><strong>입전수수(入廛垂手):</strong> 깨달음을 얻어 완전해진 뒤, 중생을 위해 다시 속세로 나가 매일의 현실에 새롭게 참여하는 마지막 단계</li>
+                        <li><strong>완전한 공간적 회귀:</strong> 치유의 사찰(산사)에서 자아를 통합하고 다진 뒤, 다시 우리가 치열하게 살아내야 할 일상적 공간(속세)으로 회귀하는 실천적 삶</li>
+                    </ul>
+                    <p class="highlight-text">"템플스테이는 현실 도피가 아닌,<br>치열한 일상으로의 담대한 복귀이다."</p>
+                    <style>
+                        .bullet-list { margin-left: 1.5rem; margin-bottom: 2rem; list-style-type: none; padding-left: 0; }
+                        .bullet-list li { margin-bottom: 1rem; position: relative; }
+                        .bullet-list li::before { content: "▪"; position: absolute; left: -1.2rem; color: var(--accent); }
+                        .bullet-list strong { color: #000; }
+                    </style>
+                </div>
+            </section>
+
+            <!-- Section 5 -->
+            <section class="script-section" data-step="discussion">
+                <div class="section-badge">토론 / DISCUSSION</div>
+                <h2 class="section-title">함께 나누어 볼 주제</h2>
+                
+                <div class="script-card">
+                    <div style="margin-bottom: 2.5rem;">
+                        <strong style="color: var(--accent); font-size: 1.2rem; display: block; margin-bottom: 0.5rem;">💬 토론 주제 1</strong>
+                        진정한 심리 치유는 사찰처럼 <strong>'일상을 벗어난 특별한 공간'</strong>이 있어야만 가능한가, 아니면 <strong>일상 공간 안</strong>에서도 충분히 이루어질 수 있는가?
+                    </div>
+                    <div>
+                        <strong style="color: var(--accent); font-size: 1.2rem; display: block; margin-bottom: 0.5rem;">💬 토론 주제 2</strong>
+                        깨달음을 얻은 후 다시 속세로 돌아가는 것(입전수수)은 <strong>치유의 완성</strong>인가, 아니면 <strong>치유를 포기</strong>하는 것인가?
+                    </div>
+                    
+                    <p style="margin-top: 50px; text-align: center; font-style: italic; opacity: 0.7;">이상으로 발표를 마치겠습니다. 경청해 주셔서 감사합니다.</p>
+                </div>
+            </section>
+
+            <!-- Padding for scrolling to the end -->
+            <div style="height: 50vh;"></div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
